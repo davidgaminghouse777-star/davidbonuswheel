@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Gaming House - Bonus Wheel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="namePopup" class="popup">
+    <div class="popup-box">
+        <h2>🎁 Welcome!</h2>
+        <p>Enter your Full Name</p>
+        <input type="text" id="playerName" placeholder="Full Name">
+        <button onclick="startGame()">Continue</button>
+    </div>
+</div>
+
+<div class="container">
+    <h1>DAVID GAMING HOUSE</h1>
+    <canvas id="wheel" width="500" height="500"></canvas>
+    <div class="pointer"></div>
+    <button id="spinBtn">SPIN</button>
+</div>
+
+<div id="resultPopup" class="popup hidden">
+    <div class="popup-box">
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
